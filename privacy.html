@@ -35,24 +35,67 @@ a{color:#1E2430}a:hover{opacity:.85}
 .motion-off .fl,.motion-off .flo,.motion-off .spin,.motion-off .ping,.motion-off .bob,.motion-off .dots,.motion-off .mql,.motion-off .mqr{animation-play-state:paused}
 @media (max-width: 900px){.lens,.hs{display:none}.st2,.st3{margin-top:0}}
 section[id]{scroll-margin-top:110px}
+/* mobile v3 */
+.hd-menu{display:none;position:static}.hd-menu summary{list-style:none;cursor:pointer}.hd-menu summary::-webkit-details-marker{display:none}
+.hd-menu .ic-x{display:none}.hd-menu[open] .ic-x{display:block}.hd-menu[open] .ic-bars{display:none}
+.m-only{display:none}
+@media (max-width: 760px){
+header{top:8px !important;margin:8px 8px -68px !important}
+header>div{flex-wrap:nowrap !important;gap:8px !important;min-height:60px !important;padding:8px 8px 8px 18px !important}
+header img{height:17px !important}
+.hd-nav,.hd-cr,.hd-sep{display:none !important}
+.hd-menu{display:block;margin-left:auto}
+.hd-ct{padding:0 18px !important;min-height:44px !important;font-size:15px !important}
+.sp{padding-top:64px !important;padding-bottom:64px !important}
+.mqw{padding:14px 0 !important}.mq>span{font-size:30px !important;gap:18px !important;padding-right:18px !important}.mq>span>span{width:8px !important;height:8px !important}
+.kpi{flex:1 1 40% !important;padding-top:20px !important}.kpi p:first-child span:first-child{font-size:44px !important}
+.row{padding:22px 0 !important;gap:10px 16px !important}.row .num{display:none}.row h3{font-size:30px !important}
+.ricon{width:56px !important;height:56px !important;border-radius:16px !important}.ricon img{width:46px !important}
+.gfig{flex:0 0 calc(50% - 10px) !important}.gfig:only-child{flex-basis:100% !important}.gfig3{flex:0 0 calc(33.333% - 14px) !important}
+.dsec{margin-top:56px !important}.ckpi{padding:24px !important}.ckpi p:first-child span:first-child{font-size:48px !important}
+.svh{padding:48px 20px 56px !important}.svh h2{margin-top:28px !important}.svh p{margin-top:20px !important}.svh a{margin-top:32px !important}
+.kv{flex:0 0 66% !important;min-width:0 !important}
+.mbox{padding:14px 18px !important}
+.iss-head{display:none !important}.iss-lab{flex:1 1 100% !important;flex-direction:row !important;align-items:baseline !important;gap:10px;padding:12px 18px !important}
+.iss-box{padding:16px 18px !important;font-size:15px !important}.m-only{display:block !important}
+.rstep{flex:1 1 40% !important;padding:20px 12px !important}.rstep img{width:64px !important}
+nav[aria-label="ページ内リンク"]{flex-wrap:nowrap !important;overflow-x:auto;gap:0 22px !important;-webkit-overflow-scrolling:touch}
+nav[aria-label="ページ内リンク"] a{white-space:nowrap;min-height:48px !important}
+nav[aria-label="ページ送り"]{display:flex !important;flex-wrap:wrap;justify-content:space-between;margin-top:64px !important}
+nav[aria-label="ページ送り"] a{white-space:nowrap}
+nav[aria-label="ページ送り"] .pg-list{order:-1;flex:1 1 100%;justify-content:center}
+}
 </style>
 <style>@media (prefers-reduced-motion: no-preference){html{scroll-behavior:smooth}}</style>
 </head>
 <body>
 <div class="site" id="site" style="font-family: 'Figtree', 'Noto Sans JP', sans-serif; color: #2A2F38; background: #FFFFFF; min-height: 100vh;">
 <header style="position: sticky; top: 12px; z-index: 20; margin: 12px 12px -88px;">
-<div style="background: rgba(255,255,255,0.97); border-radius: 16px; box-shadow: 0 8px 32px rgba(20,24,60,0.10); padding: 10px clamp(16px, 2.4vw, 36px); display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; min-height: 76px; box-sizing: border-box;">
+<div style="position: relative; background: rgba(255,255,255,0.97); border-radius: 16px; box-shadow: 0 8px 32px rgba(20,24,60,0.10); padding: 10px clamp(16px, 2.4vw, 36px); display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; min-height: 76px; box-sizing: border-box;">
 <a href="index.html" style="display: inline-flex; align-items: center; min-height: 44px;"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="logo-black" alt="ROLE:SILENCE" style="display: block; height: 22px; width: auto;"></a>
-<span aria-hidden="true" style="width: 1px; height: 36px; background: #E3E5EA;"></span>
-<nav aria-label="メインメニュー" style="display: flex; flex-wrap: wrap; align-items: center; gap: 0 28px; font-size: 17px; font-weight: 600; flex: 1 1 auto;">
+<span class="hd-sep" aria-hidden="true" style="width: 1px; height: 36px; background: #E3E5EA;"></span>
+<nav class="hd-nav" aria-label="メインメニュー" style="display: flex; flex-wrap: wrap; align-items: center; gap: 0 28px; font-size: 17px; font-weight: 600; flex: 1 1 auto;">
 <a href="services.html" style="text-decoration: none; padding: 12px 0;">Services</a>
 <a href="works.html" style="text-decoration: none; padding: 12px 0;">Works</a>
 <a href="services.html#plans" style="text-decoration: none; padding: 12px 0;">What we do</a>
 <a href="news.html" style="text-decoration: none; padding: 12px 0;">News</a>
 </nav>
-<a href="contact.html?type=creator" style="font-size: 17px; font-weight: 600; text-decoration: none; padding: 12px 0;">For Creators</a>
-<span aria-hidden="true" style="width: 1px; height: 36px; background: #E3E5EA;"></span>
-<a href="contact.html" style="background: #3340F5; color: #FFFFFF; font-size: 17px; font-weight: 700; text-decoration: none; padding: 0 28px; min-height: 48px; border-radius: 999px; display: inline-flex; align-items: center;">Contact</a>
+<a class="hd-cr" href="contact.html?type=creator" style="font-size: 17px; font-weight: 600; text-decoration: none; padding: 12px 0;">For Creators</a>
+<span class="hd-sep" aria-hidden="true" style="width: 1px; height: 36px; background: #E3E5EA;"></span>
+<details class="hd-menu">
+<summary aria-label="メニュー" style="width: 44px; height: 44px; border-radius: 50%; background: #F1F2F4; display: flex; align-items: center; justify-content: center;">
+<svg class="ic-bars" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" fill="none" stroke="#2A2F38" stroke-width="2" stroke-linecap="round"></path></svg>
+<svg class="ic-x" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" fill="none" stroke="#2A2F38" stroke-width="2" stroke-linecap="round"></path></svg>
+</summary>
+<nav aria-label="スマートフォン用メニュー" style="position: absolute; left: 0; right: 0; top: calc(100% + 8px); background: #FFFFFF; border-radius: 16px; box-shadow: 0 16px 40px rgba(20,24,60,0.16); padding: 8px 20px 20px; color: #2A2F38;">
+<a href="services.html" style="display: block; padding: 14px 4px; font-size: 18px; font-weight: 700; text-decoration: none; border-bottom: 1px solid #ECEEF2;">Services</a>
+<a href="works.html" style="display: block; padding: 14px 4px; font-size: 18px; font-weight: 700; text-decoration: none; border-bottom: 1px solid #ECEEF2;">Works</a>
+<a href="services.html#plans" style="display: block; padding: 14px 4px; font-size: 18px; font-weight: 700; text-decoration: none; border-bottom: 1px solid #ECEEF2;">What we do</a>
+<a href="news.html" style="display: block; padding: 14px 4px; font-size: 18px; font-weight: 700; text-decoration: none; border-bottom: 1px solid #ECEEF2;">News</a>
+<a href="contact.html?type=creator" style="display: block; padding: 14px 4px; font-size: 18px; font-weight: 700; text-decoration: none; border-bottom: 1px solid #ECEEF2;">For Creators</a>
+</nav>
+</details>
+<a class="hd-ct" href="contact.html" style="background: #3340F5; color: #FFFFFF; font-size: 17px; font-weight: 700; text-decoration: none; padding: 0 28px; min-height: 48px; border-radius: 999px; display: inline-flex; align-items: center;">Contact</a>
 </div>
 </header>
 <section style="background: #F7F8FA; padding: 150px clamp(20px, 3.4vw, 48px) 56px; box-sizing: border-box;">

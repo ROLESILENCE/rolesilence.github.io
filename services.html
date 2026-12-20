@@ -38,24 +38,67 @@ section[id]{scroll-margin-top:110px}
 .faq summary{list-style:none;cursor:pointer}.faq summary::-webkit-details-marker{display:none}.faq[open] .pm{rotate:45deg}.pm{transition:rotate .3s}
 .zoom{overflow:hidden}.zoom img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}.zoom:hover img,.card:hover .zoom img{transform:scale(1.04)}
 section[id]{scroll-margin-top:110px}.tbl{width:100%;border-collapse:separate;border-spacing:0}.tbl th,.tbl td{text-align:left;vertical-align:top}
+/* mobile v3 */
+.hd-menu{display:none;position:static}.hd-menu summary{list-style:none;cursor:pointer}.hd-menu summary::-webkit-details-marker{display:none}
+.hd-menu .ic-x{display:none}.hd-menu[open] .ic-x{display:block}.hd-menu[open] .ic-bars{display:none}
+.m-only{display:none}
+@media (max-width: 760px){
+header{top:8px !important;margin:8px 8px -68px !important}
+header>div{flex-wrap:nowrap !important;gap:8px !important;min-height:60px !important;padding:8px 8px 8px 18px !important}
+header img{height:17px !important}
+.hd-nav,.hd-cr,.hd-sep{display:none !important}
+.hd-menu{display:block;margin-left:auto}
+.hd-ct{padding:0 18px !important;min-height:44px !important;font-size:15px !important}
+.sp{padding-top:64px !important;padding-bottom:64px !important}
+.mqw{padding:14px 0 !important}.mq>span{font-size:30px !important;gap:18px !important;padding-right:18px !important}.mq>span>span{width:8px !important;height:8px !important}
+.kpi{flex:1 1 40% !important;padding-top:20px !important}.kpi p:first-child span:first-child{font-size:44px !important}
+.row{padding:22px 0 !important;gap:10px 16px !important}.row .num{display:none}.row h3{font-size:30px !important}
+.ricon{width:56px !important;height:56px !important;border-radius:16px !important}.ricon img{width:46px !important}
+.gfig{flex:0 0 calc(50% - 10px) !important}.gfig:only-child{flex-basis:100% !important}.gfig3{flex:0 0 calc(33.333% - 14px) !important}
+.dsec{margin-top:56px !important}.ckpi{padding:24px !important}.ckpi p:first-child span:first-child{font-size:48px !important}
+.svh{padding:48px 20px 56px !important}.svh h2{margin-top:28px !important}.svh p{margin-top:20px !important}.svh a{margin-top:32px !important}
+.kv{flex:0 0 66% !important;min-width:0 !important}
+.mbox{padding:14px 18px !important}
+.iss-head{display:none !important}.iss-lab{flex:1 1 100% !important;flex-direction:row !important;align-items:baseline !important;gap:10px;padding:12px 18px !important}
+.iss-box{padding:16px 18px !important;font-size:15px !important}.m-only{display:block !important}
+.rstep{flex:1 1 40% !important;padding:20px 12px !important}.rstep img{width:64px !important}
+nav[aria-label="ページ内リンク"]{flex-wrap:nowrap !important;overflow-x:auto;gap:0 22px !important;-webkit-overflow-scrolling:touch}
+nav[aria-label="ページ内リンク"] a{white-space:nowrap;min-height:48px !important}
+nav[aria-label="ページ送り"]{display:flex !important;flex-wrap:wrap;justify-content:space-between;margin-top:64px !important}
+nav[aria-label="ページ送り"] a{white-space:nowrap}
+nav[aria-label="ページ送り"] .pg-list{order:-1;flex:1 1 100%;justify-content:center}
+}
 </style>
 <style>@media (prefers-reduced-motion: no-preference){html{scroll-behavior:smooth}}</style>
 </head>
 <body>
 <div class="site" id="site" style="font-family: 'Figtree', 'Noto Sans JP', sans-serif; color: #2A2F38; background: #FFFFFF; min-height: 100vh;">
 <header style="position: sticky; top: 12px; z-index: 20; margin: 12px 12px -88px;">
-<div style="background: rgba(255,255,255,0.97); border-radius: 16px; box-shadow: 0 8px 32px rgba(20,24,60,0.10); padding: 10px clamp(16px, 2.4vw, 36px); display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; min-height: 76px; box-sizing: border-box;">
+<div style="position: relative; background: rgba(255,255,255,0.97); border-radius: 16px; box-shadow: 0 8px 32px rgba(20,24,60,0.10); padding: 10px clamp(16px, 2.4vw, 36px); display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; min-height: 76px; box-sizing: border-box;">
 <a href="index.html" style="display: inline-flex; align-items: center; min-height: 44px;"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="logo-black" alt="ROLE:SILENCE" style="display: block; height: 22px; width: auto;"></a>
-<span aria-hidden="true" style="width: 1px; height: 36px; background: #E3E5EA;"></span>
-<nav aria-label="メインメニュー" style="display: flex; flex-wrap: wrap; align-items: center; gap: 0 28px; font-size: 17px; font-weight: 600; flex: 1 1 auto;">
+<span class="hd-sep" aria-hidden="true" style="width: 1px; height: 36px; background: #E3E5EA;"></span>
+<nav class="hd-nav" aria-label="メインメニュー" style="display: flex; flex-wrap: wrap; align-items: center; gap: 0 28px; font-size: 17px; font-weight: 600; flex: 1 1 auto;">
 <a href="services.html" style="text-decoration: none; padding: 12px 0;">Services</a>
 <a href="works.html" style="text-decoration: none; padding: 12px 0;">Works</a>
 <a href="services.html#plans" style="text-decoration: none; padding: 12px 0;">What we do</a>
 <a href="news.html" style="text-decoration: none; padding: 12px 0;">News</a>
 </nav>
-<a href="contact.html?type=creator" style="font-size: 17px; font-weight: 600; text-decoration: none; padding: 12px 0;">For Creators</a>
-<span aria-hidden="true" style="width: 1px; height: 36px; background: #E3E5EA;"></span>
-<a href="contact.html" style="background: #3340F5; color: #FFFFFF; font-size: 17px; font-weight: 700; text-decoration: none; padding: 0 28px; min-height: 48px; border-radius: 999px; display: inline-flex; align-items: center;">Contact</a>
+<a class="hd-cr" href="contact.html?type=creator" style="font-size: 17px; font-weight: 600; text-decoration: none; padding: 12px 0;">For Creators</a>
+<span class="hd-sep" aria-hidden="true" style="width: 1px; height: 36px; background: #E3E5EA;"></span>
+<details class="hd-menu">
+<summary aria-label="メニュー" style="width: 44px; height: 44px; border-radius: 50%; background: #F1F2F4; display: flex; align-items: center; justify-content: center;">
+<svg class="ic-bars" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" fill="none" stroke="#2A2F38" stroke-width="2" stroke-linecap="round"></path></svg>
+<svg class="ic-x" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" fill="none" stroke="#2A2F38" stroke-width="2" stroke-linecap="round"></path></svg>
+</summary>
+<nav aria-label="スマートフォン用メニュー" style="position: absolute; left: 0; right: 0; top: calc(100% + 8px); background: #FFFFFF; border-radius: 16px; box-shadow: 0 16px 40px rgba(20,24,60,0.16); padding: 8px 20px 20px; color: #2A2F38;">
+<a href="services.html" style="display: block; padding: 14px 4px; font-size: 18px; font-weight: 700; text-decoration: none; border-bottom: 1px solid #ECEEF2;">Services</a>
+<a href="works.html" style="display: block; padding: 14px 4px; font-size: 18px; font-weight: 700; text-decoration: none; border-bottom: 1px solid #ECEEF2;">Works</a>
+<a href="services.html#plans" style="display: block; padding: 14px 4px; font-size: 18px; font-weight: 700; text-decoration: none; border-bottom: 1px solid #ECEEF2;">What we do</a>
+<a href="news.html" style="display: block; padding: 14px 4px; font-size: 18px; font-weight: 700; text-decoration: none; border-bottom: 1px solid #ECEEF2;">News</a>
+<a href="contact.html?type=creator" style="display: block; padding: 14px 4px; font-size: 18px; font-weight: 700; text-decoration: none; border-bottom: 1px solid #ECEEF2;">For Creators</a>
+</nav>
+</details>
+<a class="hd-ct" href="contact.html" style="background: #3340F5; color: #FFFFFF; font-size: 17px; font-weight: 700; text-decoration: none; padding: 0 28px; min-height: 48px; border-radius: 999px; display: inline-flex; align-items: center;">Contact</a>
 </div>
 </header>
 <section id="top" style="position: relative; overflow: hidden; background-color: #3340F5; background-image: radial-gradient(ellipse at 50% 30%, rgba(255,255,255,0.20), rgba(255,255,255,0) 62%); color: #FFFFFF; min-height: 540px; padding: 150px clamp(20px, 3.4vw, 48px) 72px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: flex-end;">
@@ -72,7 +115,7 @@ section[id]{scroll-margin-top:110px}.tbl{width:100%;border-collapse:separate;bor
 <p style="position: relative; margin: 32px 0 0; max-width: 680px; font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: clamp(17px, 1.6vw, 22px); line-height: 1.8;">キャスティングから効果検証まで。インフルエンサー施策を、ひとつの窓口で一気通貫に支援します。</p>
 </section>
 <nav aria-label="ページ内リンク" style="background: #FFFFFF; border-bottom: 1px solid #E4E6EC; padding: 0 clamp(20px, 3.4vw, 48px); display: flex; flex-wrap: wrap; gap: 4px 28px;"><a href="#casting" style="display: inline-flex; align-items: center; min-height: 56px; font-family: 'Noto Sans JP', sans-serif; font-size: 14px; font-weight: 700; color: #2A2F38; text-decoration: none;">サービス</a><a href="#issue" style="display: inline-flex; align-items: center; min-height: 56px; font-family: 'Noto Sans JP', sans-serif; font-size: 14px; font-weight: 700; color: #2A2F38; text-decoration: none;">課題と打ち手</a><a href="#why" style="display: inline-flex; align-items: center; min-height: 56px; font-family: 'Noto Sans JP', sans-serif; font-size: 14px; font-weight: 700; color: #2A2F38; text-decoration: none;">選ばれる理由</a><a href="#plans" style="display: inline-flex; align-items: center; min-height: 56px; font-family: 'Noto Sans JP', sans-serif; font-size: 14px; font-weight: 700; color: #2A2F38; text-decoration: none;">プランと料金</a><a href="#report" style="display: inline-flex; align-items: center; min-height: 56px; font-family: 'Noto Sans JP', sans-serif; font-size: 14px; font-weight: 700; color: #2A2F38; text-decoration: none;">成果レポート</a><a href="#apparel" style="display: inline-flex; align-items: center; min-height: 56px; font-family: 'Noto Sans JP', sans-serif; font-size: 14px; font-weight: 700; color: #2A2F38; text-decoration: none;">アパレル</a><a href="#faq" style="display: inline-flex; align-items: center; min-height: 56px; font-family: 'Noto Sans JP', sans-serif; font-size: 14px; font-weight: 700; color: #2A2F38; text-decoration: none;">よくある質問</a></nav>
-<section id="casting" style="position: relative; background: #FFFFFF; padding: clamp(96px, 10vw, 160px) clamp(20px, 3.4vw, 48px); box-sizing: border-box;">
+<section class="sp" id="casting" style="position: relative; background: #FFFFFF; padding: clamp(96px, 10vw, 160px) clamp(20px, 3.4vw, 48px); box-sizing: border-box;">
 <p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #3340F5;"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #3340F5;"></span>01 — Influencer Casting</p><h2 class="rv" style="margin: 24px 0 0; font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: clamp(28px, 3.3vw, 50px); line-height: 1.5; color: #2A2F38;">キャスティングを起点に、<br>SNS施策の<span style="color: #3340F5;">全工程を一気通貫</span>で支援</h2><p class="rv" style="margin: 24px 0 0; max-width: 640px; font-family: 'Noto Sans JP', sans-serif; font-size: 17px; line-height: 2; color: #5A6170;">ターゲットの明確化からレポーティングまで、ひとつの窓口で対応します。</p>
 <div style="margin-top: 64px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px clamp(40px, 6vw, 96px);">
 <div class="rv" style="flex: 1 1 380px; max-width: 520px; min-width: 0; position: relative;">
@@ -108,32 +151,32 @@ section[id]{scroll-margin-top:110px}.tbl{width:100%;border-collapse:separate;bor
 </div>
 </div>
 </section>
-<section id="issue" style="position: relative; background: #F7F8FA; padding: clamp(96px, 10vw, 160px) clamp(20px, 3.4vw, 48px); box-sizing: border-box;">
+<section class="sp" id="issue" style="position: relative; background: #F7F8FA; padding: clamp(96px, 10vw, 160px) clamp(20px, 3.4vw, 48px); box-sizing: border-box;">
 <p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #3340F5;"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #3340F5;"></span>Issue</p><h2 class="rv" style="margin: 24px 0 0; font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: clamp(28px, 3.3vw, 50px); line-height: 1.5; color: #2A2F38;">SNS施策の内製の課題は、<br><span style="color: #3340F5;">ROLE:SILENCEに任せて解消</span></h2><p class="rv" style="margin: 24px 0 0; max-width: 640px; font-family: 'Noto Sans JP', sans-serif; font-size: 17px; line-height: 2; color: #5A6170;">内製の限界は、人手不足ではなく「見えないコストとリスク」にあります。</p>
 <div style="margin-top: 56px; display: flex; flex-direction: column; gap: 16px;">
-<div class="rv" style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end;">
+<div class="rv iss-head" style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end;">
 <div style="flex: 0 0 160px;"></div>
 <div style="flex: 1 1 300px; min-width: 0; display: flex; align-items: center; gap: 14px;"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="icon-bell" alt="" style="display: block; width: 64px; height: auto;"><span style="font-family: 'Noto Sans JP', sans-serif; font-size: 18px; font-weight: 700; color: #5A6170;">社内で対応する場合</span></div>
 <div style="flex: 1 1 300px; min-width: 0; display: flex; align-items: center; gap: 14px;"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="icon-check" alt="" style="display: block; width: 64px; height: auto;"><span style="font-family: 'Noto Sans JP', sans-serif; font-size: 18px; font-weight: 700; color: #3340F5;">ROLE:SILENCEに任せた場合</span></div>
 </div>
 <div class="rv" style="display: flex; flex-wrap: wrap; gap: 16px; align-items: stretch;">
-<div style="flex: 0 0 160px; padding: 24px; border-radius: 16px; background: #1C2230; color: #FFFFFF; display: flex; flex-direction: column; justify-content: center;"><span style="font-family: 'Noto Sans JP', sans-serif; font-size: 18px; font-weight: 700;">施策前</span><span style="margin-top: 4px; font-family: 'Noto Sans JP', sans-serif; font-size: 13px; color: #AEB6C4;">戦略・策定</span></div>
-<div style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; padding: 24px 28px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E4E6EC; display: flex; align-items: center; gap: 16px; font-family: 'Noto Sans JP', sans-serif; font-size: 16px; line-height: 1.8; color: #5A6170;">リサーチ工数が膨大で、成果につながる人選の正解がわからない</div>
-<div style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; padding: 24px 28px; border-radius: 16px; background: #3340F5; color: #FFFFFF; display: flex; align-items: center; gap: 16px; font-family: 'Noto Sans JP', sans-serif; font-size: 16px; font-weight: 700; line-height: 1.8;">条件を伝えるだけで、これまでの知見から合う人をご提案</div>
+<div class="iss-lab" style="flex: 0 0 160px; padding: 24px; border-radius: 16px; background: #1C2230; color: #FFFFFF; display: flex; flex-direction: column; justify-content: center;"><span style="font-family: 'Noto Sans JP', sans-serif; font-size: 18px; font-weight: 700;">施策前</span><span style="margin-top: 4px; font-family: 'Noto Sans JP', sans-serif; font-size: 13px; color: #AEB6C4;">戦略・策定</span></div>
+<div class="iss-box" style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; padding: 24px 28px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E4E6EC; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 4px; font-family: 'Noto Sans JP', sans-serif; font-size: 16px; line-height: 1.8; color: #5A6170;"><span class="m-only" style="display: none; font-size: 12px; font-weight: 700; color: #5A6170;">社内で対応する場合</span>リサーチ工数が膨大で、成果につながる人選の正解がわからない</div>
+<div class="iss-box" style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; padding: 24px 28px; border-radius: 16px; background: #3340F5; color: #FFFFFF; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 4px; font-family: 'Noto Sans JP', sans-serif; font-size: 16px; font-weight: 700; line-height: 1.8;"><span class="m-only" style="display: none; font-size: 12px; font-weight: 700; color: rgba(255,255,255,0.8);">ROLE:SILENCEに任せた場合</span>条件を伝えるだけで、これまでの知見から合う人をご提案</div>
 </div>
 <div class="rv" style="display: flex; flex-wrap: wrap; gap: 16px; align-items: stretch;">
-<div style="flex: 0 0 160px; padding: 24px; border-radius: 16px; background: #1C2230; color: #FFFFFF; display: flex; flex-direction: column; justify-content: center;"><span style="font-family: 'Noto Sans JP', sans-serif; font-size: 18px; font-weight: 700;">施策中</span><span style="margin-top: 4px; font-family: 'Noto Sans JP', sans-serif; font-size: 13px; color: #AEB6C4;">制作・進行</span></div>
-<div style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; padding: 24px 28px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E4E6EC; display: flex; align-items: center; gap: 16px; font-family: 'Noto Sans JP', sans-serif; font-size: 16px; line-height: 1.8; color: #5A6170;">個別連絡・手戻り・PR表記のチェックで、担当者の工数が膨大</div>
-<div style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; padding: 24px 28px; border-radius: 16px; background: #3340F5; color: #FFFFFF; display: flex; align-items: center; gap: 16px; font-family: 'Noto Sans JP', sans-serif; font-size: 16px; font-weight: 700; line-height: 1.8;">連絡・支払い・進行などの窓口業務をまるごと代行</div>
+<div class="iss-lab" style="flex: 0 0 160px; padding: 24px; border-radius: 16px; background: #1C2230; color: #FFFFFF; display: flex; flex-direction: column; justify-content: center;"><span style="font-family: 'Noto Sans JP', sans-serif; font-size: 18px; font-weight: 700;">施策中</span><span style="margin-top: 4px; font-family: 'Noto Sans JP', sans-serif; font-size: 13px; color: #AEB6C4;">制作・進行</span></div>
+<div class="iss-box" style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; padding: 24px 28px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E4E6EC; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 4px; font-family: 'Noto Sans JP', sans-serif; font-size: 16px; line-height: 1.8; color: #5A6170;"><span class="m-only" style="display: none; font-size: 12px; font-weight: 700; color: #5A6170;">社内で対応する場合</span>個別連絡・手戻り・PR表記のチェックで、担当者の工数が膨大</div>
+<div class="iss-box" style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; padding: 24px 28px; border-radius: 16px; background: #3340F5; color: #FFFFFF; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 4px; font-family: 'Noto Sans JP', sans-serif; font-size: 16px; font-weight: 700; line-height: 1.8;"><span class="m-only" style="display: none; font-size: 12px; font-weight: 700; color: rgba(255,255,255,0.8);">ROLE:SILENCEに任せた場合</span>連絡・支払い・進行などの窓口業務をまるごと代行</div>
 </div>
 <div class="rv" style="display: flex; flex-wrap: wrap; gap: 16px; align-items: stretch;">
-<div style="flex: 0 0 160px; padding: 24px; border-radius: 16px; background: #1C2230; color: #FFFFFF; display: flex; flex-direction: column; justify-content: center;"><span style="font-family: 'Noto Sans JP', sans-serif; font-size: 18px; font-weight: 700;">施策後</span><span style="margin-top: 4px; font-family: 'Noto Sans JP', sans-serif; font-size: 13px; color: #AEB6C4;">分析・拡張</span></div>
-<div style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; padding: 24px 28px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E4E6EC; display: flex; align-items: center; gap: 16px; font-family: 'Noto Sans JP', sans-serif; font-size: 16px; line-height: 1.8; color: #5A6170;">表面的な数値しか追えず、二次利用の交渉でトラブルになりやすい</div>
-<div style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; padding: 24px 28px; border-radius: 16px; background: #3340F5; color: #FFFFFF; display: flex; align-items: center; gap: 16px; font-family: 'Noto Sans JP', sans-serif; font-size: 16px; font-weight: 700; line-height: 1.8;">レポート作成から二次利用の交渉窓口まで一括で対応</div>
+<div class="iss-lab" style="flex: 0 0 160px; padding: 24px; border-radius: 16px; background: #1C2230; color: #FFFFFF; display: flex; flex-direction: column; justify-content: center;"><span style="font-family: 'Noto Sans JP', sans-serif; font-size: 18px; font-weight: 700;">施策後</span><span style="margin-top: 4px; font-family: 'Noto Sans JP', sans-serif; font-size: 13px; color: #AEB6C4;">分析・拡張</span></div>
+<div class="iss-box" style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; padding: 24px 28px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E4E6EC; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 4px; font-family: 'Noto Sans JP', sans-serif; font-size: 16px; line-height: 1.8; color: #5A6170;"><span class="m-only" style="display: none; font-size: 12px; font-weight: 700; color: #5A6170;">社内で対応する場合</span>表面的な数値しか追えず、二次利用の交渉でトラブルになりやすい</div>
+<div class="iss-box" style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; padding: 24px 28px; border-radius: 16px; background: #3340F5; color: #FFFFFF; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 4px; font-family: 'Noto Sans JP', sans-serif; font-size: 16px; font-weight: 700; line-height: 1.8;"><span class="m-only" style="display: none; font-size: 12px; font-weight: 700; color: rgba(255,255,255,0.8);">ROLE:SILENCEに任せた場合</span>レポート作成から二次利用の交渉窓口まで一括で対応</div>
 </div>
 </div>
 </section>
-<section id="why" style="position: relative; background: #FFFFFF; padding: clamp(96px, 10vw, 160px) clamp(20px, 3.4vw, 48px); box-sizing: border-box;">
+<section class="sp" id="why" style="position: relative; background: #FFFFFF; padding: clamp(96px, 10vw, 160px) clamp(20px, 3.4vw, 48px); box-sizing: border-box;">
 <p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #3340F5;"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #3340F5;"></span>Why ROLE:SILENCE</p><h2 class="rv" style="margin: 24px 0 0; font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: clamp(28px, 3.3vw, 50px); line-height: 1.5; color: #2A2F38;">直接の関係を強みに、<br><span style="color: #3340F5;">高精度な人選と適正な価格</span>を実現</h2><p class="rv" style="margin: 24px 0 0; max-width: 640px; font-family: 'Noto Sans JP', sans-serif; font-size: 17px; line-height: 2; color: #5A6170;">SaaS型・大手代理店型のサービスとの違いを整理しました。</p>
 <div class="rv" style="margin-top: 56px; overflow-x: auto;">
 <table class="tbl" style="min-width: 820px;">
@@ -161,9 +204,9 @@ section[id]{scroll-margin-top:110px}.tbl{width:100%;border-collapse:separate;bor
 </tbody>
 </table>
 </div>
-<p class="rv" style="margin: 20px 0 0; font-family: 'Noto Sans JP', sans-serif; font-size: 13px; color: #5A6170;">◎：優位　△：課題あり</p>
+<p class="rv" style="margin: 20px 0 0; font-family: 'Noto Sans JP', sans-serif; font-size: 13px; color: #5A6170;">◎：優位　△：課題あり<span class="m-only" style="display: none; margin-top: 4px;">表は横にスクロールできます</span></p>
 </section>
-<section id="plans" style="position: relative; background: #F7F8FA; padding: clamp(96px, 10vw, 160px) clamp(20px, 3.4vw, 48px); box-sizing: border-box;">
+<section class="sp" id="plans" style="position: relative; background: #F7F8FA; padding: clamp(96px, 10vw, 160px) clamp(20px, 3.4vw, 48px); box-sizing: border-box;">
 <p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #3340F5;"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #3340F5;"></span>Plan</p><h2 class="rv" style="margin: 24px 0 0; font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: clamp(28px, 3.3vw, 50px); line-height: 1.5; color: #2A2F38;">目的別の5つのプランを、<br><span style="color: #3340F5;">ご予算に応じて組み合わせて</span>ご提案</h2><p class="rv" style="margin: 24px 0 0; max-width: 640px; font-family: 'Noto Sans JP', sans-serif; font-size: 17px; line-height: 2; color: #5A6170;">オンライン施策を軸に、必要に応じて撮影・イベントなどオフラインの支援をプラスします。</p>
 <div style="margin-top: 56px; display: flex; flex-wrap: wrap; gap: 32px;">
 <div style="flex: 1 1 100%; min-width: 0;">
@@ -232,29 +275,29 @@ section[id]{scroll-margin-top:110px}.tbl{width:100%;border-collapse:separate;bor
 </div>
 <p class="rv" style="margin: 28px 0 0; font-family: 'Noto Sans JP', sans-serif; font-size: 13px; color: #5A6170;">※アカウントの再生回数やいいね数などによって変動します。</p>
 </section>
-<section id="report" style="position: relative; background: #FFFFFF; padding: clamp(96px, 10vw, 160px) clamp(20px, 3.4vw, 48px); box-sizing: border-box;">
+<section class="sp" id="report" style="position: relative; background: #FFFFFF; padding: clamp(96px, 10vw, 160px) clamp(20px, 3.4vw, 48px); box-sizing: border-box;">
 <p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #3340F5;"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #3340F5;"></span>Report</p><h2 class="rv" style="margin: 24px 0 0; font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: clamp(28px, 3.3vw, 50px); line-height: 1.5; color: #2A2F38;">ご要望に合わせた、<br><span style="color: #3340F5;">成果報告レポート</span>を作成</h2><p class="rv" style="margin: 24px 0 0; max-width: 640px; font-family: 'Noto Sans JP', sans-serif; font-size: 17px; line-height: 2; color: #5A6170;">目的（認知・体験・EC売上など）に合わせて、報告する指標を施策前にすり合わせます。</p>
 <h3 class="rv" style="margin: 56px 0 0; font-size: 14px; font-weight: 700; letter-spacing: 0.24em; color: #5A6170;">FLOW　報告の流れ</h3>
 <div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 20px;">
-<div class="rv" style="flex: 1 1 220px; min-width: 0; position: relative; padding: 32px 24px 28px; border-radius: 20px; background: #FFFFFF; border: 1px solid #E4E6EC; text-align: center;">
+<div class="rv rstep" style="flex: 1 1 220px; min-width: 0; position: relative; padding: 32px 24px 28px; border-radius: 20px; background: #FFFFFF; border: 1px solid #E4E6EC; text-align: center;">
 <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="icon-chat" alt="" style="display: block; width: 96px; height: auto; margin: 0 auto;">
 <p style="margin: 16px 0 0; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; color: #3340F5;">STEP 1</p>
 <h3 style="margin: 6px 0 0; font-family: 'Noto Sans JP', sans-serif; font-size: 19px; font-weight: 700;">ヒアリング</h3>
 <p style="margin: 6px 0 0; font-family: 'Noto Sans JP', sans-serif; font-size: 14px; color: #5A6170;">目的・KPIの確認</p>
 </div>
-<div class="rv" style="flex: 1 1 220px; min-width: 0; position: relative; padding: 32px 24px 28px; border-radius: 20px; background: #FFFFFF; border: 1px solid #E4E6EC; text-align: center;">
+<div class="rv rstep" style="flex: 1 1 220px; min-width: 0; position: relative; padding: 32px 24px 28px; border-radius: 20px; background: #FFFFFF; border: 1px solid #E4E6EC; text-align: center;">
 <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="icon-doc" alt="" style="display: block; width: 96px; height: auto; margin: 0 auto;">
 <p style="margin: 16px 0 0; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; color: #3340F5;">STEP 2</p>
 <h3 style="margin: 6px 0 0; font-family: 'Noto Sans JP', sans-serif; font-size: 19px; font-weight: 700;">報告項目の設計</h3>
 <p style="margin: 6px 0 0; font-family: 'Noto Sans JP', sans-serif; font-size: 14px; color: #5A6170;">計測方法のすり合わせ</p>
 </div>
-<div class="rv" style="flex: 1 1 220px; min-width: 0; position: relative; padding: 32px 24px 28px; border-radius: 20px; background: #FFFFFF; border: 1px solid #E4E6EC; text-align: center;">
+<div class="rv rstep" style="flex: 1 1 220px; min-width: 0; position: relative; padding: 32px 24px 28px; border-radius: 20px; background: #FFFFFF; border: 1px solid #E4E6EC; text-align: center;">
 <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="icon-phone" alt="" style="display: block; width: 96px; height: auto; margin: 0 auto;">
 <p style="margin: 16px 0 0; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; color: #3340F5;">STEP 3</p>
 <h3 style="margin: 6px 0 0; font-family: 'Noto Sans JP', sans-serif; font-size: 19px; font-weight: 700;">施策の実施</h3>
 <p style="margin: 6px 0 0; font-family: 'Noto Sans JP', sans-serif; font-size: 14px; color: #5A6170;">必要に応じて中間共有</p>
 </div>
-<div class="rv" style="flex: 1 1 220px; min-width: 0; position: relative; padding: 32px 24px 28px; border-radius: 20px; background: #FFFFFF; border: 1px solid #E4E6EC; text-align: center;">
+<div class="rv rstep" style="flex: 1 1 220px; min-width: 0; position: relative; padding: 32px 24px 28px; border-radius: 20px; background: #FFFFFF; border: 1px solid #E4E6EC; text-align: center;">
 <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="icon-trend" alt="" style="display: block; width: 96px; height: auto; margin: 0 auto;">
 <p style="margin: 16px 0 0; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; color: #3340F5;">STEP 4</p>
 <h3 style="margin: 6px 0 0; font-family: 'Noto Sans JP', sans-serif; font-size: 19px; font-weight: 700;">成果報告</h3>
@@ -272,7 +315,7 @@ section[id]{scroll-margin-top:110px}.tbl{width:100%;border-collapse:separate;bor
 </div>
 <p class="rv" style="margin: 20px 0 0; font-family: 'Noto Sans JP', sans-serif; font-size: 13px; line-height: 1.8; color: #5A6170;">※EC流入・売上は計測可能な範囲で報告します。報告項目はご要望・計測環境に応じて調整します。</p>
 </section>
-<section id="apparel" style="position: relative; background: #F7F8FA; padding: clamp(96px, 10vw, 160px) clamp(20px, 3.4vw, 48px); box-sizing: border-box;">
+<section class="sp" id="apparel" style="position: relative; background: #F7F8FA; padding: clamp(96px, 10vw, 160px) clamp(20px, 3.4vw, 48px); box-sizing: border-box;">
 <div style="display: flex; flex-wrap: wrap-reverse; align-items: center; gap: 56px clamp(40px, 6vw, 96px);">
 <div aria-hidden="true" style="flex: 1 1 420px; max-width: 560px; min-width: 0; position: relative; aspect-ratio: 1 / 1; border-radius: 32px; overflow: hidden; background-color: #1C2230; background-image: radial-gradient(circle at 35% 28%, rgba(255,255,255,0.16), rgba(255,255,255,0) 58%);">
 <img class="bob" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="rs-pearlring" alt="" style="position: absolute; left: 14%; top: 16%; width: 42%;">
@@ -292,7 +335,7 @@ section[id]{scroll-margin-top:110px}.tbl{width:100%;border-collapse:separate;bor
 </div>
 </div>
 </section>
-<section id="next" style="position: relative; overflow: hidden; background-color: #3340F5; background-image: radial-gradient(ellipse at 80% 0%, rgba(255,255,255,0.18), rgba(255,255,255,0) 60%); color: #FFFFFF; padding: clamp(96px, 10vw, 160px) clamp(20px, 3.4vw, 48px); box-sizing: border-box;">
+<section class="sp" id="next" style="position: relative; overflow: hidden; background-color: #3340F5; background-image: radial-gradient(ellipse at 80% 0%, rgba(255,255,255,0.18), rgba(255,255,255,0) 60%); color: #FFFFFF; padding: clamp(96px, 10vw, 160px) clamp(20px, 3.4vw, 48px); box-sizing: border-box;">
 <p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #FFFFFF;"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #FFFFFF;"></span>Next Action</p>
 <h2 class="rv" style="margin: 24px 0 0; font-family: 'Noto Sans JP', sans-serif; font-weight: 700; font-size: clamp(28px, 3.3vw, 50px); line-height: 1.5; color: #FFFFFF;">まずは貴社の<br>PR目的やご希望条件をお聞かせください</h2>
 <p class="rv" style="margin: 24px 0 0; max-width: 640px; font-family: 'Noto Sans JP', sans-serif; font-size: 17px; line-height: 2; color: rgba(255,255,255,0.85);">お伺いした内容をもとに、候補リストと運用シミュレーションをご提案します。</p>
@@ -324,7 +367,7 @@ section[id]{scroll-margin-top:110px}.tbl{width:100%;border-collapse:separate;bor
 <a href="works.html" class="arw" style="display: inline-flex; align-items: center; gap: 14px; min-height: 60px; padding: 0 32px; border-radius: 999px; border: 1.5px solid rgba(255,255,255,0.6); color: #FFFFFF; font-size: 17px; font-weight: 700; text-decoration: none;">導入事例を見る<span aria-hidden="true">→</span></a>
 </div>
 </section>
-<section id="faq" style="background: #FFFFFF; padding: clamp(96px, 10vw, 160px) clamp(20px, 3.4vw, 48px); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px clamp(40px, 6vw, 96px);">
+<section class="sp" id="faq" style="background: #FFFFFF; padding: clamp(96px, 10vw, 160px) clamp(20px, 3.4vw, 48px); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px clamp(40px, 6vw, 96px);">
 <div style="flex: 1 1 280px; min-width: 0;"><p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #3340F5;"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #3340F5;"></span>FAQ</p><h2 class="sl" style="margin: 24px 0 0; font-weight: 700; font-size: clamp(40px, 5vw, 80px); line-height: 1.05; letter-spacing: -0.03em;">よくある質問</h2></div>
 <div style="flex: 999 1 560px; min-width: 0; border-top: 1px solid #E4E6EC;">
 <details class="faq" style="border-bottom: 1px solid #E4E6EC;"><summary style="display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 28px 0; font-family: 'Noto Sans JP', sans-serif; font-size: 18px; font-weight: 700; line-height: 1.6;"><span>料金の目安を教えてください。</span><span class="pm" aria-hidden="true" style="flex: 0 0 auto; font-size: 28px; font-weight: 400; color: #3340F5;">+</span></summary><p style="margin: 0; padding: 0 0 28px; font-family: 'Noto Sans JP', sans-serif; font-size: 15px; line-height: 2; color: #5A6170;">認知拡大プラン・購買促進プランは、起用するアカウントのフォロワー数×1〜2円が目安です（再生回数やいいね数などによって変動します）。モデル起用・撮影ディレクション・イベント運営は、内容に応じて個別にお見積りします。</p></details>
